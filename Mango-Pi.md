@@ -1,0 +1,1 @@
+1. [https://github.com/readysloth/gentoo-autoinstall/wiki/Installing-Gentoo-on-your-PC-VM-or-downloading-docker-image](Installing Gentoo on your PC VM or downloading docker image)
