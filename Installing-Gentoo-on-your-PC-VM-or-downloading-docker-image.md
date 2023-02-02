@@ -8,6 +8,14 @@ If you prefer docker approach more, then :
 3. update repositories with command `emerge-webrsync`
 4. install `sys-devel/crossdev` with command `emerge sys-devel/crossdev`
 5. install `sys-kernel/genkernel` with command `emerge sys-kernel/genkernel`
+6. install `app-emulation/qemu` with command
+```bash
+USE='
+static-user
+qemu_softmmu_targets_aarch64
+qemu_user_targets_aarch64
+' emerge app-emulation/qemu`
+```
 
 Now you should be good to go and proceed to cross-compile gentoo packages for
 SBC *url*.
