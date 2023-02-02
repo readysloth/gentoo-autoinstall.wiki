@@ -7,6 +7,7 @@ If you prefer docker approach more, then :
 2. run it with command `docker run -it --rm gentoo/stage3:latest`
 3. update repositories with command `emerge-webrsync`
 4. install `sys-devel/crossdev` with command `emerge sys-devel/crossdev`
+5. install `sys-kernel/genkernel` with command `emerge sys-kernel/genkernel`
 
 Now you should be good to go and proceed to cross-compile gentoo packages for
 SBC *url*.
