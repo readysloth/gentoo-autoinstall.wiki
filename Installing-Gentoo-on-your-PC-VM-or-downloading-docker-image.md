@@ -14,7 +14,7 @@ USE='
 static-user
 qemu_softmmu_targets_aarch64
 qemu_user_targets_aarch64
-' emerge app-emulation/qemu`
+' emerge app-emulation/qemu
 ```
 
 Now you should be good to go and proceed to cross-compile gentoo packages for
