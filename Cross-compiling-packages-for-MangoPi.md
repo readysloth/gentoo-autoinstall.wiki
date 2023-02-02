@@ -1,3 +1,7 @@
+You can read about details of cross-compilation in corresponding Gentoo wiki articles:
+["Cross build environment"](https://wiki.gentoo.org/wiki/Cross_build_environment) and
+["crossdev"](https://wiki.gentoo.org/wiki/Crossdev).
+
 For cross-compilation of packages is recommended to use `binhost` branch of current repository, but first of all I recommend you to **carefully** read `packages.py` file and add/delete packages/use-flags you would (or would not) need.
 
 Also, **carefully**, read description (and maybe explore implementation) of
