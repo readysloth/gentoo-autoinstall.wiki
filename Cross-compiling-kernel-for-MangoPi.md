@@ -14,6 +14,7 @@ genkernel --lvm \
           --kernel-config=PATH_TO_CONFIG \
           all
 ```
+You can add `--menuconfig` option, if you want to change supplied configuration.
 
 Example:
 
