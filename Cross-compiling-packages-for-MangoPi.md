@@ -34,7 +34,7 @@ to set up binary package host, so if you really want to use different approach,
 edit creation of binhost config in `system_install.py` on `mango-pi` branch
 before installation
 
-## If there is errors in package compilation
+## If there are errors in package compilation
 
 Don't worry, there would be some packages that fail to build. If pou running merged build, you should check `@world.stderr`, `@world.stdout`, `@system.stderr`, `@system.stdout` to see, if enough packages are built, or build process failed early on.
 
