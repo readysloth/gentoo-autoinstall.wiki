@@ -22,3 +22,7 @@ My installation command looks like this:
 ```bash
 python3 install.py install -u bluetooth -f 10G -ambt "$LOOP_DEVICE"
 ```
+
+**This process is slow**. Some packages needed on target system will build in `qemu-user`. I think it's bearable, considering that build-install process is not taken on every day basis.
+
+On my Intel Core i5-8250U with 23 GB of RAM installation takes roughly 24h and package build takes around 10h.
