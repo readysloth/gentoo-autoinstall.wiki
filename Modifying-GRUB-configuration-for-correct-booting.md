@@ -36,3 +36,7 @@ menuentry 'GNU/Linux' --class gnu-linux --class gnu --class os $menuentry_id_opt
 ```
 
 Now you should have a working Gentoo on your MangoPi MQ-Quad.
+
+## /etc/inittab modification for UART
+
+To correctly initialize your UART on boot, open `/etc/inittab` with an editor and change `ttyAMA0` to `ttyS0`
