@@ -35,4 +35,4 @@ menuentry 'GNU/Linux' --class gnu-linux --class gnu --class os $menuentry_id_opt
 }
 ```
 
-Now you should have a working Gentoo on your MangoPi.
+Now you should have a working Gentoo on your MangoPi MQ-Quad.
