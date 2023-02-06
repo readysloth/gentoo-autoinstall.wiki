@@ -34,3 +34,5 @@ menuentry 'GNU/Linux' --class gnu-linux --class gnu --class os $menuentry_id_opt
         devicetree /u-boot.dtb
 }
 ```
+
+Now you should have a working Gentoo on your MangoPi.
