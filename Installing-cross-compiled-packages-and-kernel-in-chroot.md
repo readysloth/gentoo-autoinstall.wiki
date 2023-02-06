@@ -47,3 +47,20 @@ Example:
 initrd  /initramfs-arm64-6.1.8-gentoo-arm64
 devicetree /u-boot.dtb
 ```
+
+In the your `menuentry` should look similar to this:
+
+```
+### BEGIN /etc/grub.d/10_linux ###
+menuentry 'GNU/Linux' --class gnu-linux --class gnu --class os $menuentry_id_option 'gnulinux-simple-7133a901-388c-48ea-ad3e-0e0e94bed6ff' {
+        load_video
+        insmod gzio
+        insmod part_msdos
+        insmod fat
+        search --no-floppy --fs-uuid --set=root E1E1-941A
+        echo    'Loading Linux arm64-6.1.8-gentoo-arm64 ...'
+        linux   /kernel-arm64-6.1.8-gentoo-arm64 root=/dev/mapper/lvg-rootfs ro dolvm root=UUID=7133a901-388c-48ea-ad3e-0e0e94bed6ff
+        initrd  /initramfs-arm64-6.1.8-gentoo-arm64
+        devicetree /u-boot.dtb
+}
+```
